@@ -1,0 +1,6 @@
+services:
+  tg-bot:
+    image: tg-bot-w:latest
+    env_file:
+      - .env
+
